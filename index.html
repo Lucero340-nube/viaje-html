@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viajes Internacionales — Lucero Vicente Fonseca</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="top">
+    <div class="header-inner">
+      <div class="logo">✈ <span>Viajes</span> Internacionales</div>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#que-es" class="nav-link">¿Qué es?</a></li>
+          <li><a href="#caracteristicas" class="nav-link">Características</a></li>
+          <li><a href="#ejemplos" class="nav-link">Ejemplos</a></li>
+          <li><a href="#galeria" class="nav-link">Galería</a></li>
+          <li><a href="#opinion" class="nav-link">Opinión</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="inicio" class="section hero-section">
+      <div class="hero-img-wrapper">
+        <img src="img/hero.jpg" alt="Viajes Internacionales" onerror="this.style.display='none'; document.querySelector('.hero-fallback').style.display='flex'"/>
+        <div class="hero-fallback">🌍</div>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-tag">Submódulo 2 — Práctica HTML5</p>
+        <h1>Descubre el <span class="accent">Mundo</span></h1>
+        <p class="hero-desc">Explorar nuevos países, culturas y paisajes es una de las experiencias más enriquecedoras que un ser humano puede vivir.</p>
+        <a href="#que-es" class="btn-primary">Conocer más</a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: ¿QUÉ ES? -->
+    <section id="que-es" class="section">
+      <div class="sec-header">
+        <span class="sec-num">01</span>
+        <h2>¿Qué son los <span class="accent">Viajes Internacionales?</span></h2>
+      </div>
+      <div class="two-col">
+        <article class="text-block">
+          <p>Los <strong>viajes internacionales</strong> son desplazamientos que realizan las personas fuera de su país de origen con distintos propósitos: turismo, negocios, estudio o visita a familiares.</p>
+          <p>Se consideran una de las actividades más importantes a nivel global, ya que impulsan la economía, fomentan el intercambio cultural y amplían la perspectiva de quienes los realizan.</p>
+          <p>Cada año, millones de personas cruzan fronteras para conocer nuevos lugares, probar gastronomías distintas y vivir experiencias únicas que no podrían tener en su país natal.</p>
+        </article>
+        <article class="img-card">
+          <img src="img/que-es.jpg" alt="Viajeros internacionales" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback">🗺️<p>Viajeros del mundo</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="section bg-light">
+      <div class="sec-header centered">
+        <span class="sec-num">02</span>
+        <h2>Características <span class="accent">Principales</span></h2>
+        <p class="sec-desc">Lo que hace especiales a los viajes internacionales</p>
+      </div>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">🌐</div>
+          <img src="img/cultura.jpg" alt="Cultura" onerror="this.style.display='none'"/>
+          <h3>Intercambio Cultural</h3>
+          <p>Conocer otras culturas, idiomas y tradiciones enriquece la visión del mundo y fomenta el respeto entre pueblos.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🍜</div>
+          <img src="img/gastronomia.jpg" alt="Gastronomía" onerror="this.style.display='none'"/>
+          <h3>Gastronomía</h3>
+          <p>Cada país tiene platillos únicos. Probar comida auténtica es una de las mejores formas de conocer una cultura.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🏛️</div>
+          <img src="img/historia.jpg" alt="Historia" onerror="this.style.display='none'"/>
+          <h3>Sitios Históricos</h3>
+          <p>El mundo está lleno de maravillas: pirámides, castillos, templos y ciudades antiguas que cuentan historias fascinantes.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧳</div>
+          <img src="img/aventura.jpg" alt="Aventura" onerror="this.style.display='none'"/>
+          <h3>Aventura y Naturaleza</h3>
+          <p>Desde la selva amazónica hasta los fiordos noruegos, la naturaleza ofrece paisajes impresionantes en cada rincón del planeta.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🤝</div>
+          <img src="img/conexiones.jpg" alt="Conexiones" onerror="this.style.display='none'"/>
+          <h3>Nuevas Conexiones</h3>
+          <p>Viajar permite conocer personas de todo el mundo, crear amistades y ampliar redes tanto personales como profesionales.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📚</div>
+          <img src="img/idiomas.jpg" alt="Idiomas" onerror="this.style.display='none'"/>
+          <h3>Aprendizaje de Idiomas</h3>
+          <p>La mejor forma de aprender un idioma es vivir en el país donde se habla. Los viajes aceleran el aprendizaje de lenguas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: EJEMPLOS -->
+    <section id="ejemplos" class="section">
+      <div class="sec-header">
+        <span class="sec-num">03</span>
+        <h2>Destinos <span class="accent">Populares</span></h2>
+        <p class="sec-desc">Algunos de los lugares más visitados del mundo</p>
+      </div>
+      <div class="examples-grid">
+        <article class="example-card">
+          <div class="ex-img-wrap">
+            <img src="img/paris.jpg" alt="París" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-fallback sm">🗼</div>
+          </div>
+          <div class="ex-body">
+            <span class="ex-country">🇫🇷 Francia</span>
+            <h3>París</h3>
+            <p>La "Ciudad de la Luz" es uno de los destinos más visitados del mundo. La Torre Eiffel, el Louvre y sus cafés la hacen única.</p>
+          </div>
+        </article>
+        <article class="example-card">
+          <div class="ex-img-wrap">
+            <img src="img/tokio.jpg" alt="Tokio" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-fallback sm">🗾</div>
+          </div>
+          <div class="ex-body">
+            <span class="ex-country">🇯🇵 Japón</span>
+            <h3>Tokio</h3>
+            <p>Una mezcla perfecta de tradición y modernidad. Templos milenarios junto a rascacielos tecnológicos y una gastronomía incomparable.</p>
+          </div>
+        </article>
+        <article class="example-card">
+          <div class="ex-img-wrap">
+            <img src="img/roma.jpg" alt="Roma" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-fallback sm">🏛️</div>
+          </div>
+          <div class="ex-body">
+            <span class="ex-country">🇮🇹 Italia</span>
+            <h3>Roma</h3>
+            <p>La ciudad eterna guarda siglos de historia. El Coliseo, el Vaticano y la Fontana di Trevi son visitas obligadas.</p>
+          </div>
+        </article>
+        <article class="example-card">
+          <div class="ex-img-wrap">
+            <img src="img/nyc.jpg" alt="Nueva York" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-fallback sm">🗽</div>
+          </div>
+          <div class="ex-body">
+            <span class="ex-country">🇺🇸 Estados Unidos</span>
+            <h3>Nueva York</h3>
+            <p>La ciudad que nunca duerme. Times Square, Central Park y la Estatua de la Libertad son íconos reconocidos en todo el mundo.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: GALERÍA -->
+    <section id="galeria" class="section bg-light">
+      <div class="sec-header centered">
+        <span class="sec-num">04</span>
+        <h2>Galería <span class="accent">de Destinos</span></h2>
+        <p class="sec-desc">Imágenes de los lugares más hermosos del planeta</p>
+      </div>
+      <div class="gallery">
+        <article class="gal-item wide">
+          <img src="g1.png" alt="Paisaje" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🌅</div>
+          <div class="gal-label">Atardecer en Santorini</div>
+        </article>
+        <article class="gal-item">
+          <img src="g2.png" alt="Playa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🏖️</div>
+          <div class="gal-label">Maldivas</div>
+        </article>
+        <article class="gal-item">
+          <img src="g3.png" alt="Montañas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🏔️</div>
+          <div class="gal-label">Alpes Suizos</div>
+        </article>
+        <article class="gal-item">
+          <img src="g4.png" alt="Ciudad" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🌃</div>
+          <div class="gal-label">Shanghái de noche</div>
+        </article>
+        <article class="gal-item">
+          <img src="g5.png" alt="Selva" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🌿</div>
+          <div class="gal-label">Amazonas, Brasil</div>
+        </article>
+        <article class="gal-item tall">
+          <img src="g6.png" alt="Desierto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback gal">🏜️</div>
+          <div class="gal-label">Sahara, Marruecos</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6: OPINIÓN -->
+    <section id="opinion" class="section">
+      <div class="sec-header centered">
+        <span class="sec-num">05</span>
+        <h2>Mi <span class="accent">Opinión</span></h2>
+        <p class="sec-desc">Reflexión personal sobre los viajes internacionales</p>
+      </div>
+      <div class="opinion-wrap">
+        <article class="opinion-card">
+          <img src="img/opinion.jpg" alt="Opinión" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback op">💭</div>
+          <blockquote>
+            "Viajar es la única cosa en la que gastas dinero y te hace más rico."
+          </blockquote>
+          <div class="opinion-text">
+            <p>Considero que los viajes internacionales son mucho más que un pasatiempo: son una forma de educación. Conocer otros países te enseña a valorar lo que tienes y a entender que existen muchas formas válidas de vivir.</p>
+            <p>En un mundo cada vez más globalizado, tener la capacidad de adaptarse a distintas culturas es una habilidad valiosa tanto en lo personal como en lo profesional.</p>
+            <p>Me gustaría en algún momento visitar Japón, ya que su mezcla de tradición y tecnología me parece fascinante y única en el mundo.</p>
+          </div>
+          <p class="author">— Lucero Vicente Fonseca</p>
+        </article>
+
+        <div class="tips">
+          <h4>Consejos para viajar</h4>
+          <ul>
+            <li>📄 Verifica que tu pasaporte esté vigente</li>
+            <li>💉 Revisa si necesitas vacunas para el destino</li>
+            <li>💵 Lleva dinero en efectivo local</li>
+            <li>📱 Descarga mapas sin conexión</li>
+            <li>🔒 Contrata un seguro de viaje</li>
+            <li>🌐 Aprende frases básicas del idioma local</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-logo">✈ Viajes Internacionales</p>
+    <p>Práctica HTML5 — Submódulo 2</p>
+    <p>Realizado por: <strong>Lucero Vicente Fonseca</strong></p>
+    <a href="#top" class="back-top">↑ Volver arriba</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
